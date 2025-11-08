@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		AAAA29782EBF1DCF007E62F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAAA295D2EBF1DCD007E62F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAAA29642EBF1DCD007E62F0;
+			remoteInfo = FloatingTabBarSujeoClub;
+		};
+		AAAA29822EBF1DCF007E62F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAAA295D2EBF1DCD007E62F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAAA29642EBF1DCD007E62F0;
+			remoteInfo = FloatingTabBarSujeoClub;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AAAA29652EBF1DCD007E62F0 /* FloatingTabBarSujeoClub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FloatingTabBarSujeoClub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAAA29772EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FloatingTabBarSujeoClubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAAA29812EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FloatingTabBarSujeoClubUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AAAA29672EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FloatingTabBarSujeoClub;
+			sourceTree = "<group>";
+		};
+		AAAA297A2EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FloatingTabBarSujeoClubTests;
+			sourceTree = "<group>";
+		};
+		AAAA29842EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FloatingTabBarSujeoClubUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAAA29622EBF1DCD007E62F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA29742EBF1DCF007E62F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA297E2EBF1DCF007E62F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAAA295C2EBF1DCD007E62F0 = {
+			isa = PBXGroup;
+			children = (
+				AAAA29672EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */,
+				AAAA297A2EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests */,
+				AAAA29842EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests */,
+				AAAA29662EBF1DCD007E62F0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAAA29662EBF1DCD007E62F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAAA29652EBF1DCD007E62F0 /* FloatingTabBarSujeoClub.app */,
+				AAAA29772EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests.xctest */,
+				AAAA29812EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAAA29642EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAA298B2EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClub" */;
+			buildPhases = (
+				AAAA29612EBF1DCD007E62F0 /* Sources */,
+				AAAA29622EBF1DCD007E62F0 /* Frameworks */,
+				AAAA29632EBF1DCD007E62F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AAAA29672EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */,
+			);
+			name = FloatingTabBarSujeoClub;
+			packageProductDependencies = (
+			);
+			productName = FloatingTabBarSujeoClub;
+			productReference = AAAA29652EBF1DCD007E62F0 /* FloatingTabBarSujeoClub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AAAA29762EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAA298E2EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClubTests" */;
+			buildPhases = (
+				AAAA29732EBF1DCF007E62F0 /* Sources */,
+				AAAA29742EBF1DCF007E62F0 /* Frameworks */,
+				AAAA29752EBF1DCF007E62F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAAA29792EBF1DCF007E62F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AAAA297A2EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests */,
+			);
+			name = FloatingTabBarSujeoClubTests;
+			packageProductDependencies = (
+			);
+			productName = FloatingTabBarSujeoClubTests;
+			productReference = AAAA29772EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AAAA29802EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAA29912EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClubUITests" */;
+			buildPhases = (
+				AAAA297D2EBF1DCF007E62F0 /* Sources */,
+				AAAA297E2EBF1DCF007E62F0 /* Frameworks */,
+				AAAA297F2EBF1DCF007E62F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAAA29832EBF1DCF007E62F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AAAA29842EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests */,
+			);
+			name = FloatingTabBarSujeoClubUITests;
+			packageProductDependencies = (
+			);
+			productName = FloatingTabBarSujeoClubUITests;
+			productReference = AAAA29812EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAAA295D2EBF1DCD007E62F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AAAA29642EBF1DCD007E62F0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					AAAA29762EBF1DCF007E62F0 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = AAAA29642EBF1DCD007E62F0;
+					};
+					AAAA29802EBF1DCF007E62F0 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = AAAA29642EBF1DCD007E62F0;
+					};
+				};
+			};
+			buildConfigurationList = AAAA29602EBF1DCD007E62F0 /* Build configuration list for PBXProject "FloatingTabBarSujeoClub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AAAA295C2EBF1DCD007E62F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AAAA29662EBF1DCD007E62F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAAA29642EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */,
+				AAAA29762EBF1DCF007E62F0 /* FloatingTabBarSujeoClubTests */,
+				AAAA29802EBF1DCF007E62F0 /* FloatingTabBarSujeoClubUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAAA29632EBF1DCD007E62F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA29752EBF1DCF007E62F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA297F2EBF1DCF007E62F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAAA29612EBF1DCD007E62F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA29732EBF1DCF007E62F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAA297D2EBF1DCF007E62F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AAAA29792EBF1DCF007E62F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAAA29642EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */;
+			targetProxy = AAAA29782EBF1DCF007E62F0 /* PBXContainerItemProxy */;
+		};
+		AAAA29832EBF1DCF007E62F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAAA29642EBF1DCD007E62F0 /* FloatingTabBarSujeoClub */;
+			targetProxy = AAAA29822EBF1DCF007E62F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AAAA29892EBF1DCF007E62F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAAA298A2EBF1DCF007E62F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AAAA298C2EBF1DCF007E62F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FloatingTabBarSujeoClub/Preview Content\"";
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AAAA298D2EBF1DCF007E62F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FloatingTabBarSujeoClub/Preview Content\"";
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAAA298F2EBF1DCF007E62F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClubTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FloatingTabBarSujeoClub.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FloatingTabBarSujeoClub";
+			};
+			name = Debug;
+		};
+		AAAA29902EBF1DCF007E62F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClubTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FloatingTabBarSujeoClub.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FloatingTabBarSujeoClub";
+			};
+			name = Release;
+		};
+		AAAA29922EBF1DCF007E62F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClubUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FloatingTabBarSujeoClub;
+			};
+			name = Debug;
+		};
+		AAAA29932EBF1DCF007E62F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4KLMMMFY4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.acasia.FloatingTabBarSujeoClubUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FloatingTabBarSujeoClub;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAAA29602EBF1DCD007E62F0 /* Build configuration list for PBXProject "FloatingTabBarSujeoClub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA29892EBF1DCF007E62F0 /* Debug */,
+				AAAA298A2EBF1DCF007E62F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAA298B2EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA298C2EBF1DCF007E62F0 /* Debug */,
+				AAAA298D2EBF1DCF007E62F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAA298E2EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClubTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA298F2EBF1DCF007E62F0 /* Debug */,
+				AAAA29902EBF1DCF007E62F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAA29912EBF1DCF007E62F0 /* Build configuration list for PBXNativeTarget "FloatingTabBarSujeoClubUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAA29922EBF1DCF007E62F0 /* Debug */,
+				AAAA29932EBF1DCF007E62F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAAA295D2EBF1DCD007E62F0 /* Project object */;
+}
